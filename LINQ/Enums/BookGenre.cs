@@ -1,4 +1,4 @@
-﻿namespace LINQ.Models;
+﻿namespace LINQ.Enums;
 
 public enum BookGenre
 {

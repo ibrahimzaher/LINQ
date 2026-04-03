@@ -1,5 +1,5 @@
 ﻿using LINQ.Models;
-
+using LINQ.Enums;
 namespace LINQ.Helpers;
 
 internal static class ListGenerator

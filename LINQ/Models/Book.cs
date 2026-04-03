@@ -1,6 +1,5 @@
 ﻿using LINQ.Enums;
 
-using LINQ.Enums;
 
 namespace LINQ.Models;
 
